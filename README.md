@@ -1,3 +1,5 @@
+> **Примечание:** это личный форк [stoatchat/for-web](https://github.com/stoatchat/for-web) для собственного использования. Разрабатывается вайб-кодингом (с помощью AI); обновления подтягиваются из upstream-репозитория Stoat.
+
 <div align="center">
 <h1>
   Stoat Frontend
