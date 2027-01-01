@@ -320,7 +320,7 @@ export function AddBotModal(props: DialogProps & Modals & { type: "add_bot" }) {
 
                 <Column gap="sm" align>
                   <Text class="label" size="small">
-                    <Trans>Bots are not endorsed by Stoat.</Trans>
+                    <Trans>Bots are not endorsed by Chatix.</Trans>
                   </Text>
 
                   <Show when={needsPermissionStep()}>

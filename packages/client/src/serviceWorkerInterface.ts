@@ -11,7 +11,7 @@ const updateSW = registerSW({
     setPendingUpdate(() => () => void updateSW(true));
   },
   onOfflineReady() {
-    console.info("Stoat is ready to work offline :3");
+    console.info("Chatix is ready to work offline :3");
     // toast to users
   },
   onRegistered(r) {

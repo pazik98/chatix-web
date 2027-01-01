@@ -48,7 +48,7 @@ export function Feedback() {
             icon={<Symbol size={22}>star</Symbol>}
             ignoreClick
             description={
-              <Trans>Suggest new Stoat features on GitHub discussions.</Trans>
+              <Trans>Suggest new Chatix features on GitHub discussions.</Trans>
             }
           >
             <Trans>Submit feature suggestion</Trans>
@@ -95,7 +95,7 @@ export function Feedback() {
               }
               icon={<Symbol>groups_3</Symbol>}
             >
-              <Trans>Go to the Stoat Lounge</Trans>
+              <Trans>Go to the Chatix Lounge</Trans>
             </CategoryButton>
           </Match>
           <Match when={showLoungeButton && !isInLounge}>
@@ -114,7 +114,7 @@ export function Feedback() {
               }
               icon={<Symbol>groups_3</Symbol>}
             >
-              <Trans>Join the Stoat Lounge</Trans>
+              <Trans>Join the Chatix Lounge</Trans>
             </CategoryButton>
           </Match>
         </Switch>

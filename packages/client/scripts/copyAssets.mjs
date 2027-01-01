@@ -12,6 +12,7 @@ const publicFolder = resolve(packageFolder, "public");
 const assetsPath = resolve(publicFolder, "assets");
 const brandAssets = resolve(packageFolder, "assets");
 const fallbackAssets = resolve(scriptsFolder, "assets_fallback");
+const rebrandAssets = resolve(scriptsFolder, "assets_rebrand");
 
 /**
  * Recursively list every node under an assets folder as a map of relative
@@ -71,6 +72,7 @@ async function prepareAssetsFolder() {
 async function configureAssets() {
   const brandNodes = await walkTree(brandAssets);
   const fallbackNodes = await walkTree(fallbackAssets);
+  const rebrandNodes = await walkTree(rebrandAssets);
 
   if (fallbackNodes === null) {
     throw new Error(
@@ -106,9 +108,17 @@ async function configureAssets() {
   if (brandNodes !== null) {
     for (const rel of brandNodes.keys()) sources.set(rel, brandAssets);
   }
+  // Chatix rebrand overrides win over both brand and fallback per node.
+  if (rebrandNodes !== null) {
+    for (const rel of rebrandNodes.keys()) sources.set(rel, rebrandAssets);
+  }
 
   const typeOf = (rel, source) =>
-    source === brandAssets ? brandNodes?.get(rel) : fallbackNodes.get(rel);
+    source === brandAssets
+      ? brandNodes?.get(rel)
+      : source === rebrandAssets
+        ? rebrandNodes?.get(rel)
+        : fallbackNodes.get(rel);
 
   // Directory nodes first, so every symlink's parent already exists.
   for (const [rel, source] of sources) {
@@ -119,9 +129,11 @@ async function configureAssets() {
 
   let brandCount = 0;
   let fallbackCount = 0;
+  let rebrandCount = 0;
   for (const [rel, source] of sources) {
     if (typeOf(rel, source) !== "file") continue;
     if (source === brandAssets) brandCount += 1;
+    else if (source === rebrandAssets) rebrandCount += 1;
     else fallbackCount += 1;
     await lnk(join(source, rel), join(assetsPath, dirname(rel)), {
       rename: basename(rel),
@@ -134,7 +146,7 @@ async function configureAssets() {
   ).length;
   console.info(
     brandNodes !== null
-      ? `Configured Stoat assets with whitelabel fallback: ${brandCount} brand, ${fallbackCount} whitelabel file(s)${overridden > 0 ? `, ${overridden} overridden by brand` : ""}.`
+      ? `Configured Chatix assets with whitelabel fallback: ${brandCount} brand, ${fallbackCount} whitelabel file(s)${overridden > 0 ? `, ${overridden} overridden by brand` : ""}${rebrandCount > 0 ? `, ${rebrandCount} rebranded` : ""}.`
       : `Configured whitelabel fallback assets: ${fallbackCount} file(s).`,
   );
 }

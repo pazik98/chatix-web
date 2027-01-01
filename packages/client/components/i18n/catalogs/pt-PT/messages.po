@@ -913,7 +913,7 @@ msgstr ""
 #~ msgstr "Verifica o teu e-mail!"
 
 #: components/auth/src/flows/FlowConfirmReset.tsx
-msgid "Choose a new password for your Stoat account."
+msgid "Choose a new password for your Chatix account."
 msgstr ""
 
 #: components/auth/src/flows/FlowLogin.tsx
@@ -1174,8 +1174,8 @@ msgid "Could not find what you requested."
 msgstr "Não foi encontrado o teu pedido."
 
 #: components/instance/index.tsx
-msgid "Couldn't fetch Stoat configuration from {hStr}."
-msgstr "Não foi possível obter a configuração do Stoat a partir de {hStr}."
+msgid "Couldn't fetch Chatix configuration from {hStr}."
+msgstr "Não foi possível obter a configuração do Chatix a partir de {hStr}."
 
 #: components/ui/components/design/ImageCropper.tsx
 msgid "Couldn't load this image."
@@ -1530,8 +1530,8 @@ msgid "Discover"
 msgstr ""
 
 #: src/interface/Home.tsx
-msgid "Discover Stoat"
-msgstr "Descobre o Stoat"
+msgid "Discover Chatix"
+msgstr "Descobre o Chatix"
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Display & Text"
@@ -1581,12 +1581,12 @@ msgid "Donate"
 msgstr "Doar"
 
 #: src/interface/Home.tsx
-msgid "Donate to Stoat"
-msgstr "Doar ao Stoat"
+msgid "Donate to Chatix"
+msgstr "Doar ao Chatix"
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Donated to Stoat"
-msgstr "Doas-te ao Stoat"
+msgid "Donated to Chatix"
+msgstr "Doas-te ao Chatix"
 
 #: components/modal/modals/MFARecovery.tsx
 msgid "Done"
@@ -1805,8 +1805,8 @@ msgid "Extreme violence, gore or animal cruelty"
 msgstr "Violência extrema, sangue, ou crueldade animal"
 
 #: components/client/NotificationsController.ts
-msgid "Failed to enable notifications. Stoat does not have notification permission."
-msgstr "Falha ao activar notificações. O Stoat não tem permissão para enviar notificações."
+msgid "Failed to enable notifications. Chatix does not have notification permission."
+msgstr "Falha ao activar notificações. O Chatix não tem permissão para enviar notificações."
 
 #: components/client/NotificationsController.ts
 msgid "Failed to enable push notifications. Please try again later."
@@ -1942,7 +1942,7 @@ msgid "Get it on Google Play"
 msgstr "Descarrega no Google Play"
 
 #: components/auth/src/AppUpsell.tsx
-msgid "Get Stoat for Android and keep up with your friends wherever you are."
+msgid "Get Chatix for Android and keep up with your friends wherever you are."
 msgstr ""
 
 #: components/auth/src/AppUpsell.tsx
@@ -1954,16 +1954,16 @@ msgid "Gifbox Admin Panel"
 msgstr ""
 
 #: components/ui/components/features/messaging/composition/picker/GifPicker.tsx
-msgid "Gifbox is our own GIF service, so you can keep sharing GIFs right here on Stoat."
-msgstr "Gifbox é o nosso próprio serviço de GIF, para que continues a partilhar GIFs aqui mesmo no Stoat."
+msgid "Gifbox is our own GIF service, so you can keep sharing GIFs right here on Chatix."
+msgstr "Gifbox é o nosso próprio serviço de GIF, para que continues a partilhar GIFs aqui mesmo no Chatix."
 
 #: components/ui/components/features/messaging/composition/picker/GifPicker.tsx
 msgid "GIFs are now powered by Gifbox"
 msgstr "GIFs agora funcionam através do GIFbox"
 
 #: src/interface/Home.tsx
-msgid "Give feedback on Stoat"
-msgstr "Dá 'feedback' sobre o Stoat"
+msgid "Give feedback on Chatix"
+msgstr "Dá 'feedback' sobre o Chatix"
 
 #: components/modal/modals/ReportContent.tsx
 msgid "Give us some detail"
@@ -1987,8 +1987,8 @@ msgstr "Visita configurações de conta para editar o nome de utilizador"
 
 #: components/app/interface/settings/user/Feedback.tsx
 #: src/interface/Home.tsx
-msgid "Go to the Stoat Lounge"
-msgstr "Entra na sala do Stoat"
+msgid "Go to the Chatix Lounge"
+msgstr "Entra na sala do Chatix"
 
 #~ msgid "Go to the testers server"
 #~ msgstr "Ir para o servidor de testadores"
@@ -2043,8 +2043,8 @@ msgid "Help contribute to an existing or new language"
 msgstr "Ajuda a contribuir a uma língua nova ou já existente"
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Helped translate Stoat"
-msgstr "Ajudou a traduzir o Stoat"
+msgid "Helped translate Chatix"
+msgstr "Ajudou a traduzir o Chatix"
 
 #. placeholder {0}: link()
 #: components/modal/modals/CreateInvite.tsx
@@ -2104,8 +2104,8 @@ msgid "Impersonation"
 msgstr "Falsa-representação"
 
 #: src/AndroidNag.tsx
-msgid "In the meantime, install Stoat from Google Play for a faster, smoother experience designed for Android."
-msgstr "Entretanto, instala o Stoat através do Google Play para desfrutar de uma experiência mais rápida e fluída, desenvolvida para Android."
+msgid "In the meantime, install Chatix from Google Play for a faster, smoother experience designed for Android."
+msgstr "Entretanto, instala o Chatix através do Google Play para desfrutar de uma experiência mais rápida e fluída, desenvolvida para Android."
 
 #: src/interface/Friends.tsx
 msgid "Incoming"
@@ -2128,8 +2128,8 @@ msgid "Install update"
 msgstr ""
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Instead of closing, Stoat will hide in your tray."
-msgstr "Em vez de fechar, o Stoat ficará na tabela de sistema."
+msgid "Instead of closing, Chatix will hide in your tray."
+msgstr "Em vez de fechar, o Chatix ficará na tabela de sistema."
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Interface Font"
@@ -2193,13 +2193,13 @@ msgstr "Juntar a um servidor"
 #~ msgstr ""
 
 #: components/auth/src/flows/FlowCreate.tsx
-msgid "Join Stoat"
+msgid "Join Chatix"
 msgstr ""
 
 #: components/app/interface/settings/user/Feedback.tsx
 #: src/interface/Home.tsx
-msgid "Join the Stoat Lounge"
-msgstr "Juntar a Sala do Stoat"
+msgid "Join the Chatix Lounge"
+msgstr "Juntar a Sala do Chatix"
 
 #: components/ui/components/features/voice/callCard/VoiceCallCardPreview.tsx
 #: src/interface/channels/ChannelHeader.tsx
@@ -2269,16 +2269,16 @@ msgid "Latest"
 msgstr "Mais recentes"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Launch Stoat when you log into your computer."
-msgstr "Iniciar Stoat ao iniciar sessão no computador."
+msgid "Launch Chatix when you log into your computer."
+msgstr "Iniciar Chatix ao iniciar sessão no computador."
 
 #: components/ui/components/features/messaging/composition/picker/GifPicker.tsx
 msgid "Learn more"
 msgstr "Mais informação"
 
 #: components/app/interface/settings/user/bots/MyBots.tsx
-msgid "Learn more about how to create bots on Stoat."
-msgstr "Aprende mais em como criar bots no Stoat."
+msgid "Learn more about how to create bots on Chatix."
+msgstr "Aprende mais em como criar bots no Chatix."
 
 #: components/modal/modals/DeleteChannel.tsx
 #: components/modal/modals/LeaveServer.tsx
@@ -2301,8 +2301,8 @@ msgid "Leave server"
 msgstr "Sair do servidor"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Let Stoat use its own custom titlebar."
-msgstr "Deixar o Stoat usar a sua própria janela de titulo."
+msgid "Let Chatix use its own custom titlebar."
+msgstr "Deixar o Chatix usar a sua própria janela de titulo."
 
 #: src/interface/Home.tsx
 msgid "Let us know how we can improve our app by giving us feedback."
@@ -2659,11 +2659,11 @@ msgid "New Password"
 msgstr "Nova palavra-passe"
 
 #: components/app/interface/channels/text/Message.tsx
-msgid "New to Stoat"
-msgstr "Novo no Stoat"
+msgid "New to Chatix"
+msgstr "Novo no Chatix"
 
 #: components/auth/src/AuthPage.tsx
-msgid "New to Stoat?"
+msgid "New to Chatix?"
 msgstr ""
 
 #: components/app/interface/channels/text/Message.tsx
@@ -3051,7 +3051,7 @@ msgid "Push to Talk"
 msgstr ""
 
 #: components/app/interface/settings/user/voice/InputModeOptions.tsx
-msgid "Push to talk only works while Stoat is focused until you allow Accessibility access"
+msgid "Push to talk only works while Chatix is focused until you allow Accessibility access"
 msgstr ""
 
 #: components/app/interface/settings/user/voice/InputModeOptions.tsx
@@ -3227,8 +3227,8 @@ msgid "Rename Session"
 msgstr "Renomear sessão"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Rep Stoat using Discord rich presence."
-msgstr "Representa o Stoat usando Discord 'rich presence'."
+msgid "Rep Chatix using Discord rich presence."
+msgstr "Representa o Chatix usando Discord 'rich presence'."
 
 #: components/app/menus/MessageContextMenu.tsx
 msgid "Reply"
@@ -3634,8 +3634,8 @@ msgstr "Mostrar outros"
 msgid "Show unread conversations in server list"
 msgstr ""
 
-#~ msgid "Sign into Stoat"
-#~ msgstr "Iniciar sessão no Stoat"
+#~ msgid "Sign into Chatix"
+#~ msgstr "Iniciar sessão no Chatix"
 
 #~ msgid "Sign Up"
 #~ msgstr "Regista-te"
@@ -3732,38 +3732,38 @@ msgstr "Iniciar com o computador"
 msgid "Status"
 msgstr "Estatuto"
 
-#~ msgid "Stoat Desktop"
+#~ msgid "Chatix Desktop"
 #~ msgstr ""
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Stoat Developer"
-msgstr "Desenvolvidor do Stoat"
+msgid "Chatix Developer"
+msgstr "Desenvolvidor do Chatix"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Stoat for Desktop"
-msgstr "Stoat para o 'desktop'"
+msgid "Chatix for Desktop"
+msgstr "Chatix para o 'desktop'"
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Stoat Founder"
-msgstr "Fundador do Stoat"
+msgid "Chatix Founder"
+msgstr "Fundador do Chatix"
 
-#~ msgid "Stoat is one of the best ways to stay connected with your friends and community, anywhere, anytime."
-#~ msgstr "O Stoat é uma das melhores formas de te manteres ligado aos teus amigos e comunidade, em qualquer lugar, a qualquer hora."
+#~ msgid "Chatix is one of the best ways to stay connected with your friends and community, anywhere, anytime."
+#~ msgstr "O Chatix é uma das melhores formas de te manteres ligado aos teus amigos e comunidade, em qualquer lugar, a qualquer hora."
 
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
-msgid "Stoat rocks!"
-msgstr "Stoat bate forte!"
+msgid "Chatix rocks!"
+msgstr "Chatix bate forte!"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Stoat will start in the system tray."
-msgstr "O Stoat será iniciado na tabela de sistema."
+msgid "Chatix will start in the system tray."
+msgstr "O Chatix será iniciado na tabela de sistema."
 
 #: src/AndroidNag.tsx
-msgid "Stoat works best as an app"
-msgstr "O Stoat funciona melhor como aplicação"
+msgid "Chatix works best as an app"
+msgstr "O Chatix funciona melhor como aplicação"
 
 #: components/auth/src/AppUpsell.tsx
-msgid "Stoat, right on <0>your desktop.</0>"
+msgid "Chatix, right on <0>your desktop.</0>"
 msgstr ""
 
 #: components/ui/components/features/voice/callCard/VoiceCallCardActions.tsx
@@ -3803,8 +3803,8 @@ msgid "Subscriptions"
 msgstr "Subscrições"
 
 #: components/app/interface/settings/user/Feedback.tsx
-msgid "Suggest new Stoat features on GitHub discussions."
-msgstr "Sugerir novas funções para o Stoat nas discussões do GitHub."
+msgid "Suggest new Chatix features on GitHub discussions."
+msgstr "Sugerir novas funções para o Chatix nas discussões do GitHub."
 
 #: src/interface/Home.tsx
 msgid "Support the project by donating - thank you!"
@@ -4112,8 +4112,8 @@ msgstr "Desbloquear utilizador"
 
 #. placeholder {0}: err.type
 #: components/i18n/errors.tsx
-msgid "Uncaught Stoat error: {0}"
-msgstr "Erro inesperado do Stoat: {0}"
+msgid "Uncaught Chatix error: {0}"
+msgstr "Erro inesperado do Chatix: {0}"
 
 #: components/app/interface/settings/user/notifications/Sounds.tsx
 #: components/ui/components/features/voice/callCard/VoiceCallCardActions.tsx
@@ -4424,7 +4424,7 @@ msgid "We are working hard on optimising our web app for mobile."
 msgstr "Estamos a trabalhar arduamente para optimizar a nossa aplicação para telemóvel."
 
 #: components/auth/src/flows/FlowLogin.tsx
-#~ msgid "We couldn't finish logging you in. Try again, and if it keeps happening, check Stoat's status."
+#~ msgid "We couldn't finish logging you in. Try again, and if it keeps happening, check Chatix's status."
 #~ msgstr ""
 
 #: components/auth/src/flows/FlowCreate.tsx
@@ -4694,8 +4694,8 @@ msgid "You've been logged out"
 msgstr ""
 
 #: components/modal/modals/SignedOut.tsx
-msgid "You've been signed out of Stoat!"
-msgstr "A tua sessão do Stoat foi encerrada!"
+msgid "You've been signed out of Chatix!"
+msgstr "A tua sessão do Chatix foi encerrada!"
 
 #: components/i18n/errors.tsx
 msgid "You've reached your personal bot limit."

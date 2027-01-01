@@ -148,7 +148,7 @@ export function HomePage() {
                   }
                   icon={<Symbol fill>groups_3</Symbol>}
                 >
-                  <Trans>Go to the Stoat Lounge</Trans>
+                  <Trans>Go to the Chatix Lounge</Trans>
                 </CategoryButton>
               </Match>
               <Match when={showLoungeButton && !isInLounge}>
@@ -169,7 +169,7 @@ export function HomePage() {
                   }
                   icon={<Symbol fill>groups_3</Symbol>}
                 >
-                  <Trans>Join the Stoat Lounge</Trans>
+                  <Trans>Join the Chatix Lounge</Trans>
                 </CategoryButton>
               </Match>
             </Switch>
@@ -181,7 +181,7 @@ export function HomePage() {
               }
               icon={<Symbol fill>payments</Symbol>}
             >
-              <Trans>Donate to Stoat</Trans>
+              <Trans>Donate to Chatix</Trans>
             </CategoryButton>
           </SeparatedColumn>
           <SeparatedColumn>
@@ -195,7 +195,7 @@ export function HomePage() {
                 }
                 icon={<Symbol fill>explore</Symbol>}
               >
-                <Trans>Discover Stoat</Trans>
+                <Trans>Discover Chatix</Trans>
               </CategoryButton>
             </Show>
             <CategoryButton
@@ -217,7 +217,7 @@ export function HomePage() {
                 </Symbol>
               }
             >
-              <Trans>Give feedback on Stoat</Trans>
+              <Trans>Give feedback on Chatix</Trans>
             </CategoryButton>
             <CategoryButton
               onClick={() => openModal({ type: "settings", config: "user" })}

@@ -62,7 +62,7 @@ function CreateBot() {
         icon={<Symbol size={22}>library_books</Symbol>}
         onClick={() => window.open("https://developers.stoat.chat", "_blank")}
         description={
-          <Trans>Learn more about how to create bots on Stoat.</Trans>
+          <Trans>Learn more about how to create bots on Chatix.</Trans>
         }
       >
         <Trans>Developer Documentation</Trans>

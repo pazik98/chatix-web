@@ -53,7 +53,7 @@ export function InputModeOptions() {
             onClick={() => void nativeVoiceKeys()?.requestPermission()}
             description={
               <Trans>
-                Push to talk only works while Stoat is focused until you allow
+                Push to talk only works while Chatix is focused until you allow
                 Accessibility access
               </Trans>
             }

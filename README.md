@@ -2,7 +2,7 @@
 
 <div align="center">
 <h1>
-  Stoat Frontend
+  Chatix Frontend
   
   [![Stars](https://img.shields.io/github/stars/stoatchat/for-web?style=flat-square&logoColor=white)](https://github.com/stoatchat/for-web/stargazers)
   [![Forks](https://img.shields.io/github/forks/stoatchat/for-web?style=flat-square&logoColor=white)](https://github.com/stoatchat/for-web/network/members)
@@ -80,7 +80,7 @@ mise build:deps
 # build for web
 mise build
 
-# ... when building for Stoat production
+# ... when building for Chatix production
 mise build:prod
 ```
 

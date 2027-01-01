@@ -396,7 +396,7 @@ msgstr "Tud beszélni hívásban"
 
 #: components/auth/src/AuthPage.tsx
 #~ msgid "About"
-#~ msgstr "A Stoatról"
+#~ msgstr "A Chatixról"
 
 #: components/modal/modals/SignOutSessions.tsx
 msgid "Accept"
@@ -940,7 +940,7 @@ msgstr ""
 #~ msgstr "Nézd meg, hogy jött-e leveled!"
 
 #: components/auth/src/flows/FlowConfirmReset.tsx
-msgid "Choose a new password for your Stoat account."
+msgid "Choose a new password for your Chatix account."
 msgstr ""
 
 #: components/auth/src/flows/FlowLogin.tsx
@@ -1202,7 +1202,7 @@ msgid "Could not find what you requested."
 msgstr "Nem találtuk amit kerestél."
 
 #: components/instance/index.tsx
-msgid "Couldn't fetch Stoat configuration from {hStr}."
+msgid "Couldn't fetch Chatix configuration from {hStr}."
 msgstr ""
 
 #: components/ui/components/design/ImageCropper.tsx
@@ -1568,8 +1568,8 @@ msgid "Discover"
 msgstr ""
 
 #: src/interface/Home.tsx
-msgid "Discover Stoat"
-msgstr "Stoat felfedezése"
+msgid "Discover Chatix"
+msgstr "Chatix felfedezése"
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Display & Text"
@@ -1619,11 +1619,11 @@ msgid "Donate"
 msgstr "Adományozás"
 
 #: src/interface/Home.tsx
-msgid "Donate to Stoat"
+msgid "Donate to Chatix"
 msgstr "Adományozás a Stout-nak"
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Donated to Stoat"
+msgid "Donated to Chatix"
 msgstr "Adományozott a Stout-nak"
 
 #: components/modal/modals/MFARecovery.tsx
@@ -1843,7 +1843,7 @@ msgid "Extreme violence, gore or animal cruelty"
 msgstr "Extrém erőszak vagy állat bántalmazás"
 
 #: components/client/NotificationsController.ts
-msgid "Failed to enable notifications. Stoat does not have notification permission."
+msgid "Failed to enable notifications. Chatix does not have notification permission."
 msgstr ""
 
 #: components/client/NotificationsController.ts
@@ -1981,7 +1981,7 @@ msgid "Get it on Google Play"
 msgstr ""
 
 #: components/auth/src/AppUpsell.tsx
-msgid "Get Stoat for Android and keep up with your friends wherever you are."
+msgid "Get Chatix for Android and keep up with your friends wherever you are."
 msgstr ""
 
 #: components/auth/src/AppUpsell.tsx
@@ -1993,7 +1993,7 @@ msgid "Gifbox Admin Panel"
 msgstr ""
 
 #: components/ui/components/features/messaging/composition/picker/GifPicker.tsx
-msgid "Gifbox is our own GIF service, so you can keep sharing GIFs right here on Stoat."
+msgid "Gifbox is our own GIF service, so you can keep sharing GIFs right here on Chatix."
 msgstr ""
 
 #: components/ui/components/features/messaging/composition/picker/GifPicker.tsx
@@ -2001,8 +2001,8 @@ msgid "GIFs are now powered by Gifbox"
 msgstr ""
 
 #: src/interface/Home.tsx
-msgid "Give feedback on Stoat"
-msgstr "Adj visszajelzést a Stoat-on"
+msgid "Give feedback on Chatix"
+msgstr "Adj visszajelzést a Chatix-on"
 
 #: components/modal/modals/ReportContent.tsx
 msgid "Give us some detail"
@@ -2026,7 +2026,7 @@ msgstr ""
 
 #: components/app/interface/settings/user/Feedback.tsx
 #: src/interface/Home.tsx
-msgid "Go to the Stoat Lounge"
+msgid "Go to the Chatix Lounge"
 msgstr ""
 
 #~ msgid "Go to the testers server"
@@ -2083,8 +2083,8 @@ msgid "Help contribute to an existing or new language"
 msgstr ""
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Helped translate Stoat"
-msgstr "Segített a Stoat fordításában"
+msgid "Helped translate Chatix"
+msgstr "Segített a Chatix fordításában"
 
 #. placeholder {0}: link()
 #: components/modal/modals/CreateInvite.tsx
@@ -2145,7 +2145,7 @@ msgid "Impersonation"
 msgstr "Személyiség lopás"
 
 #: src/AndroidNag.tsx
-msgid "In the meantime, install Stoat from Google Play for a faster, smoother experience designed for Android."
+msgid "In the meantime, install Chatix from Google Play for a faster, smoother experience designed for Android."
 msgstr ""
 
 #: src/interface/Friends.tsx
@@ -2169,8 +2169,8 @@ msgid "Install update"
 msgstr ""
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Instead of closing, Stoat will hide in your tray."
-msgstr "Bezárás helyett, Stoat elbújik a tálcán."
+msgid "Instead of closing, Chatix will hide in your tray."
+msgstr "Bezárás helyett, Chatix elbújik a tálcán."
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Interface Font"
@@ -2234,12 +2234,12 @@ msgstr "Csatlakozás egy szerverhez"
 #~ msgstr ""
 
 #: components/auth/src/flows/FlowCreate.tsx
-msgid "Join Stoat"
+msgid "Join Chatix"
 msgstr ""
 
 #: components/app/interface/settings/user/Feedback.tsx
 #: src/interface/Home.tsx
-msgid "Join the Stoat Lounge"
+msgid "Join the Chatix Lounge"
 msgstr ""
 
 #: components/ui/components/features/voice/callCard/VoiceCallCardPreview.tsx
@@ -2310,16 +2310,16 @@ msgid "Latest"
 msgstr "Újak"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Launch Stoat when you log into your computer."
-msgstr "Induljon el a Stoat amikor bejelentkezel a gépedbe."
+msgid "Launch Chatix when you log into your computer."
+msgstr "Induljon el a Chatix amikor bejelentkezel a gépedbe."
 
 #: components/ui/components/features/messaging/composition/picker/GifPicker.tsx
 msgid "Learn more"
 msgstr ""
 
 #: components/app/interface/settings/user/bots/MyBots.tsx
-msgid "Learn more about how to create bots on Stoat."
-msgstr "Tudj meg többet hogy hogyan készíts botokat Stoat-on."
+msgid "Learn more about how to create bots on Chatix."
+msgstr "Tudj meg többet hogy hogyan készíts botokat Chatix-on."
 
 #: components/modal/modals/DeleteChannel.tsx
 #: components/modal/modals/LeaveServer.tsx
@@ -2342,7 +2342,7 @@ msgid "Leave server"
 msgstr "Szerver elhagyása"
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Let Stoat use its own custom titlebar."
+msgid "Let Chatix use its own custom titlebar."
 msgstr ""
 
 #: src/interface/Home.tsx
@@ -2702,11 +2702,11 @@ msgid "New Password"
 msgstr "Új jelszó"
 
 #: components/app/interface/channels/text/Message.tsx
-msgid "New to Stoat"
-msgstr "Új a Stoat-hoz"
+msgid "New to Chatix"
+msgstr "Új a Chatix-hoz"
 
 #: components/auth/src/AuthPage.tsx
-msgid "New to Stoat?"
+msgid "New to Chatix?"
 msgstr ""
 
 #: components/app/interface/channels/text/Message.tsx
@@ -3095,7 +3095,7 @@ msgid "Push to Talk"
 msgstr ""
 
 #: components/app/interface/settings/user/voice/InputModeOptions.tsx
-msgid "Push to talk only works while Stoat is focused until you allow Accessibility access"
+msgid "Push to talk only works while Chatix is focused until you allow Accessibility access"
 msgstr ""
 
 #: components/app/interface/settings/user/voice/InputModeOptions.tsx
@@ -3273,7 +3273,7 @@ msgid "Rename Session"
 msgstr ""
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Rep Stoat using Discord rich presence."
+msgid "Rep Chatix using Discord rich presence."
 msgstr ""
 
 #: components/app/menus/MessageContextMenu.tsx
@@ -3681,8 +3681,8 @@ msgid "Show unread conversations in server list"
 msgstr ""
 
 #: components/auth/src/flows/FlowLogin.tsx
-#~ msgid "Sign into Stoat"
-#~ msgstr "Bejelentkezés a Stoat-ba"
+#~ msgid "Sign into Chatix"
+#~ msgstr "Bejelentkezés a Chatix-ba"
 
 #: components/auth/src/flows/FlowHome.tsx
 #~ msgid "Sign Up"
@@ -3780,39 +3780,39 @@ msgstr "Indítás a géppel együtt"
 msgid "Status"
 msgstr "Státusz"
 
-#~ msgid "Stoat Desktop"
+#~ msgid "Chatix Desktop"
 #~ msgstr ""
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Stoat Developer"
+msgid "Chatix Developer"
 msgstr ""
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Stoat for Desktop"
+msgid "Chatix for Desktop"
 msgstr ""
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Stoat Founder"
-msgstr "Stoat Alapító"
+msgid "Chatix Founder"
+msgstr "Chatix Alapító"
 
 #: components/auth/src/flows/FlowHome.tsx
-#~ msgid "Stoat is one of the best ways to stay connected with your friends and community, anywhere, anytime."
-#~ msgstr "Stoat az egyik legjobb mód hogy kapcsolatban maradj a barátaiddal és társaságaiddal, akárhol, akármikor."
+#~ msgid "Chatix is one of the best ways to stay connected with your friends and community, anywhere, anytime."
+#~ msgstr "Chatix az egyik legjobb mód hogy kapcsolatban maradj a barátaiddal és társaságaiddal, akárhol, akármikor."
 
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
-msgid "Stoat rocks!"
+msgid "Chatix rocks!"
 msgstr ""
 
 #: components/app/interface/settings/user/Native.tsx
-msgid "Stoat will start in the system tray."
+msgid "Chatix will start in the system tray."
 msgstr ""
 
 #: src/AndroidNag.tsx
-msgid "Stoat works best as an app"
+msgid "Chatix works best as an app"
 msgstr ""
 
 #: components/auth/src/AppUpsell.tsx
-msgid "Stoat, right on <0>your desktop.</0>"
+msgid "Chatix, right on <0>your desktop.</0>"
 msgstr ""
 
 #: components/ui/components/features/voice/callCard/VoiceCallCardActions.tsx
@@ -3852,8 +3852,8 @@ msgid "Subscriptions"
 msgstr "Előfizetések"
 
 #: components/app/interface/settings/user/Feedback.tsx
-msgid "Suggest new Stoat features on GitHub discussions."
-msgstr "Ajánlj új funckiókat a Stoat-hoz a GitHub-on."
+msgid "Suggest new Chatix features on GitHub discussions."
+msgstr "Ajánlj új funckiókat a Chatix-hoz a GitHub-on."
 
 #: src/interface/Home.tsx
 msgid "Support the project by donating - thank you!"
@@ -4162,7 +4162,7 @@ msgstr "Felhasználó visszaengedése"
 
 #. placeholder {0}: err.type
 #: components/i18n/errors.tsx
-msgid "Uncaught Stoat error: {0}"
+msgid "Uncaught Chatix error: {0}"
 msgstr ""
 
 #: components/app/interface/settings/user/notifications/Sounds.tsx
@@ -4476,7 +4476,7 @@ msgid "We are working hard on optimising our web app for mobile."
 msgstr ""
 
 #: components/auth/src/flows/FlowLogin.tsx
-#~ msgid "We couldn't finish logging you in. Try again, and if it keeps happening, check Stoat's status."
+#~ msgid "We couldn't finish logging you in. Try again, and if it keeps happening, check Chatix's status."
 #~ msgstr ""
 
 #: components/auth/src/flows/FlowCreate.tsx
@@ -4750,8 +4750,8 @@ msgid "You've been logged out"
 msgstr ""
 
 #: components/modal/modals/SignedOut.tsx
-msgid "You've been signed out of Stoat!"
-msgstr "Kijelentkeztél a Stoat-ból!"
+msgid "You've been signed out of Chatix!"
+msgstr "Kijelentkeztél a Chatix-ból!"
 
 #: components/i18n/errors.tsx
 msgid "You've reached your personal bot limit."
