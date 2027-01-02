@@ -53,6 +53,7 @@ export function Symbol(rawProps: Props & HTMLStyledProps<"span">) {
   ]);
 
   const [cssProps, restProps] = splitCssProps(props);
+  const { class: incomingClass, ...domProps } = restProps;
   const memoClassName = createMemo(() => {
     return css(
       {
@@ -75,14 +76,16 @@ export function Symbol(rawProps: Props & HTMLStyledProps<"span">) {
 
   return (
     <styled.span
-      class={`material-symbols-${local.type ?? "outlined"} ${memoClassName()}`}
+      class={`material-symbols-${local.type ?? "outlined"} ${memoClassName()}${
+        incomingClass ? ` ${incomingClass}` : ""
+      }`}
       style={{
         display: "block",
         "font-variation-settings": memoFontVarSettings(),
         "font-size": local.size ? `${local.size}px` : undefined,
       }}
       aria-hidden="true"
-      {...restProps}
+      {...domProps}
       // @codegen directives props=props include=floating
     />
   );

@@ -145,6 +145,12 @@ msgstr ""
 msgid "{0} moved to position {1} of {2}"
 msgstr ""
 
+#. placeholder {0}: invite.uses
+#. placeholder {1}: invite.max_uses ?? "∞"
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "{0} of {1} uses"
+msgstr ""
+
 #. placeholder {0}: name(id)
 #: src/interface/navigation/servers/railDrag.ts
 msgid "{0} picked up, use the arrow keys to move it and space to drop it"
@@ -303,6 +309,10 @@ msgstr "<0/> zaktualizował nazwę grupy na <1>{0}</1>"
 msgid "<0>Be careful!</0><1/>This is not the same as the link that was displayed:"
 msgstr "<0>Ostrożnie!</0><1/>To nie jest ten sam adres, który się wyświetlał:"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "0 for unlimited"
+msgstr ""
+
 #~ msgid "1 day"
 #~ msgstr ""
 
@@ -361,6 +371,10 @@ msgstr "24 godziny"
 #~ msgid "7 days"
 #~ msgstr ""
 
+#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
+msgid "a bot"
+msgstr ""
+
 #: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
 msgid "Able to access channels on this server"
 msgstr "Pozwala na dostęp do kanałów na tym serwerze"
@@ -393,10 +407,22 @@ msgstr ""
 msgid "Acknowledge"
 msgstr "Potwierdź"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
+msgid "Active"
+msgstr ""
+
 #: components/modal/modals/AddBot.tsx
 #: components/modal/modals/AddMembersToGroup.tsx
 msgid "Add"
 msgstr "Dodaj"
+
+#. placeholder {0}: props.bot.username
+#. placeholder {1}: props.server.name
+#: components/modal/modals/AddBot.tsx
+msgid "Add {0} to {1}"
+msgstr ""
 
 #: components/modal/modals/AddFriend.tsx
 #: src/interface/Friends.tsx
@@ -448,12 +474,18 @@ msgid "Admin Panel"
 msgstr "Panel Administratora"
 
 #: components/app/interface/settings/UserSettings.tsx
+msgid "Administration"
+msgstr ""
+
+#: components/app/interface/settings/UserSettings.tsx
 msgid "Advanced"
 msgstr "Zaawansowane"
 
 #~ msgid "Affects all roles and users"
 #~ msgstr "Wpływa na wszystkie role i użytkowników"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#: src/interface/Admin.tsx
 #: src/interface/Friends.tsx
 msgid "All"
 msgstr "Wszystko"
@@ -547,6 +579,10 @@ msgstr ""
 msgid "Appearance"
 msgstr "Wygląd"
 
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Apply custom CSS"
+msgstr ""
+
 #: components/modal/modals/SignOutSessions.tsx
 msgid "Are you sure you want to clear your sessions?"
 msgstr "Czy na pewno chcesz wyczyścić swoje sesje?"
@@ -589,6 +625,10 @@ msgstr "Pozwala na zarządzanie rolami członków o niższej randze"
 msgid "Assign Roles"
 msgstr "Przypisywanie ról"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "At least {MIN_CODE_LENGTH} characters"
+msgstr ""
+
 #: components/modal/modals/ScreenShareSettings.tsx
 msgid "Audio disabled by browser"
 msgstr ""
@@ -609,10 +649,15 @@ msgstr "Awatar"
 #: components/app/interface/settings/user/_AccountCard.tsx
 #: components/auth/src/flows/FlowCheck.tsx
 #: components/auth/src/flows/FlowCreate.tsx
+#: components/modal/modals/AddBot.tsx
 #: components/modal/modals/MFAFlow.tsx
 #: src/interface/channels/AgeGate.tsx
 msgid "Back"
 msgstr "Wstecz"
+
+#: src/interface/UserPage.tsx
+msgid "Back to administration"
+msgstr ""
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
 msgid "Badges"
@@ -620,8 +665,14 @@ msgstr "Odznaki"
 
 #: components/modal/modals/BanMember.tsx
 #: components/modal/modals/BanNonMember.tsx
+#: src/interface/Admin.tsx
 msgid "Ban"
 msgstr "Zbanuj"
+
+#. placeholder {0}: banTarget()?.username
+#: src/interface/Admin.tsx
+msgid "Ban {0} from this instance."
+msgstr ""
 
 #: components/modal/modals/ReportContent.tsx
 msgid "Ban evasion"
@@ -643,13 +694,27 @@ msgstr "Zbanuj Członka"
 msgid "Ban Members"
 msgstr "Banowanie członków"
 
+#: src/interface/UserPage.tsx
+msgid "Ban Reason"
+msgstr ""
+
 #: components/app/menus/UserContextMenu.tsx
+#: src/interface/Admin.tsx
 msgid "Ban user"
 msgstr "Zbanuj użytkownika"
 
 #: components/modal/modals/BanNonMember.tsx
 msgid "Ban User"
 msgstr "Zbanuj Użytkownika"
+
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
+msgid "Banned"
+msgstr ""
+
+#: src/interface/Admin.tsx
+msgid "Banned from this instance"
+msgstr ""
 
 #: components/app/interface/settings/server/Overview.tsx
 #: components/app/interface/settings/user/profile/UserProfileEditor.tsx
@@ -673,8 +738,18 @@ msgid "Blocked User"
 msgstr "Zablokowany użytkownik"
 
 #: components/app/interface/channels/text/Message.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "Bot"
 msgstr "Bot"
+
+#: src/interface/Admin.tsx
+msgid "Bots"
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "Bots are not endorsed by Chatix."
+msgstr ""
 
 #: components/app/interface/settings/user/voice/VoiceProcessingOptions.tsx
 msgid "Browser"
@@ -764,6 +839,7 @@ msgstr ""
 #: components/modal/modals/TimeoutMember.tsx
 #: components/modal/modals/TransferGroup.tsx
 #: components/modal/modals/ViewAsRole.tsx
+#: src/interface/Admin.tsx
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -900,6 +976,41 @@ msgstr ""
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Chat Input"
 msgstr "Pole czatu"
+
+#~ msgid "Chatix Desktop"
+#~ msgstr ""
+
+#: components/ui/components/features/profiles/ProfileBadges.tsx
+msgid "Chatix Developer"
+msgstr "Deweloper Chatix"
+
+#: components/app/interface/settings/user/Native.tsx
+msgid "Chatix for Desktop"
+msgstr "Chatix na komputer"
+
+#: components/ui/components/features/profiles/ProfileBadges.tsx
+msgid "Chatix Founder"
+msgstr "Założyciel Chatix"
+
+#: components/auth/src/flows/FlowHome.tsx
+#~ msgid "Chatix is one of the best ways to stay connected with your friends and community, anywhere, anytime."
+#~ msgstr "Chatix to jeden z najlepszych sposobów, aby pozostać w kontakcie ze znajomymi i swoją społecznością — gdziekolwiek jesteś i kiedykolwiek chcesz."
+
+#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
+msgid "Chatix rocks!"
+msgstr ""
+
+#: components/app/interface/settings/user/Native.tsx
+msgid "Chatix will start in the system tray."
+msgstr ""
+
+#: src/AndroidNag.tsx
+msgid "Chatix works best as an app"
+msgstr ""
+
+#: components/auth/src/AppUpsell.tsx
+msgid "Chatix, right on <0>your desktop.</0>"
+msgstr ""
 
 #. placeholder {0}: props.discoverable instanceof Bot ? "bot" : "server"
 #: components/app/interface/settings/shared/Discoverable.tsx
@@ -1113,6 +1224,10 @@ msgstr ""
 msgid "Copy ID"
 msgstr "Skopiuj ID"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Copy invite code"
+msgstr ""
+
 #: components/app/interface/settings/server/invites/ListServerInvites.tsx
 msgid "Copy invite link"
 msgstr ""
@@ -1145,6 +1260,10 @@ msgstr "Skopiuj ID wiadomości"
 #: components/app/menus/MessageContextMenu.tsx
 msgid "Copy message link"
 msgstr "Skopiuj link wiadomości"
+
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Copy registration link"
+msgstr ""
 
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
 msgid "Copy role ID"
@@ -1350,9 +1469,25 @@ msgstr "Obecna Sesja"
 msgid "Custom"
 msgstr ""
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Custom code"
+msgstr ""
+
 #: components/ui/components/design/ColourPicker.tsx
 msgid "Custom colour"
 msgstr "Kolor niestandardowy"
+
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Custom CSS"
+msgstr ""
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Custom CSS was turned off because it was hiding the app"
+msgstr ""
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Custom CSS was turned off because the app was restarted several times in a row"
+msgstr ""
 
 #: components/modal/modals/CustomStatus.tsx
 msgid "Custom status"
@@ -1365,6 +1500,10 @@ msgstr "Niestandardowa ramka okna"
 #: components/app/interface/settings/ServerSettings.tsx
 msgid "Customisation"
 msgstr "Personalizacja"
+
+#: components/modal/modals/AddBot.tsx
+msgid "Dangerous permission"
+msgstr ""
 
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
@@ -1607,6 +1746,10 @@ msgstr ""
 msgid "Download for desktop"
 msgstr ""
 
+#: src/interface/Admin.tsx
+msgid "Drag to resize"
+msgstr ""
+
 #: components/modal/modals/ReportContent.tsx
 msgid "Drugs or illegal goods"
 msgstr "Narkotyki lub nielegalne towary"
@@ -1685,6 +1828,8 @@ msgstr "Obowiązuje od <0/> (<1/>)"
 #: components/app/interface/settings/user/Account.tsx
 #: components/auth/src/flows/Form.tsx
 #: components/modal/modals/EditEmail.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "Email"
 msgstr "Email"
 
@@ -1790,6 +1935,14 @@ msgstr "Wprowadź preferowaną nazwę użytkownika."
 #: components/app/interface/settings/ServerSettings.tsx
 msgid "Everyone"
 msgstr "Wszyscy"
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Exit"
+msgstr ""
+
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Exit safe mode"
+msgstr ""
 
 #: components/modal/modals/CreateInvite.tsx
 msgid "Expire After"
@@ -1928,6 +2081,10 @@ msgstr "Sałatka Owocowa"
 msgid "Generate a new token if it gets lost or compromised"
 msgstr "Wygeneruj nowy token, jeśli zostanie zgubiony lub naruszony"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Generate code"
+msgstr ""
+
 #: components/app/interface/settings/user/Account.tsx
 msgid "Generate Recovery Codes"
 msgstr "Wygeneruj kody odzyskiwania"
@@ -1945,12 +2102,12 @@ msgid "Get active recovery codes"
 msgstr "Uzyskaj aktywne kody odzyskiwania"
 
 #: components/auth/src/AppUpsell.tsx
-#: src/AndroidNag.tsx
-msgid "Get it on Google Play"
+msgid "Get Chatix for Android and keep up with your friends wherever you are."
 msgstr ""
 
 #: components/auth/src/AppUpsell.tsx
-msgid "Get Chatix for Android and keep up with your friends wherever you are."
+#: src/AndroidNag.tsx
+msgid "Get it on Google Play"
 msgstr ""
 
 #: components/auth/src/AppUpsell.tsx
@@ -2157,9 +2314,17 @@ msgid "Invite Bot"
 msgstr "Zaproś bota"
 
 #: components/app/interface/settings/server/invites/ListServerInvites.tsx
+#: components/app/interface/settings/user/AccountInvites.tsx
 #: components/auth/src/flows/Form.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "Invite Code"
 msgstr "Kod zaproszenia"
+
+#: components/app/interface/settings/UserSettings.tsx
+#: src/interface/Admin.tsx
+msgid "Invite Codes"
+msgstr ""
 
 #: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
 msgid "Invite Others"
@@ -2188,6 +2353,10 @@ msgstr "odznaka nieistotnego żartu 2"
 #: components/app/interface/settings/user/Language.tsx
 msgid "ISO Standard (YYYY-MM-DD)"
 msgstr "Standard ISO (YYYY-MM-DD)"
+
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Issue invite code"
+msgstr ""
 
 #: components/modal/modals/Invite.tsx
 #: components/modal/modals/JoinServer.tsx
@@ -2272,6 +2441,11 @@ msgstr "Język"
 #: components/app/interface/settings/user/Sync.tsx
 msgid "Last sync <0/>"
 msgstr "Ostatnia synchronizacja <0/>"
+
+#. placeholder {0}: invite.claimed_username
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Last used by {0}"
+msgstr ""
 
 #: src/interface/channels/text/TextSearchSidebar.tsx
 msgid "Latest"
@@ -2685,6 +2859,10 @@ msgstr "Nowy na serwerze"
 msgid "New unreads"
 msgstr ""
 
+#: components/modal/modals/AddBot.tsx
+msgid "Next"
+msgstr ""
+
 #: components/app/interface/settings/user/keybinds/labels.tsx
 msgid "Next channel"
 msgstr ""
@@ -2825,6 +3003,10 @@ msgstr "Tylko wzmianki będą Cię powiadamiać"
 msgid "Only send audio while you hold a key down"
 msgstr ""
 
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Only use CSS you trust. Custom CSS can load content from other websites, which can reveal your IP address and details about what is on screen, and it can hide or change parts of the app. If something breaks, reload or restart the app three times within a minute to turn it off."
+msgstr ""
+
 #: components/instance/index.tsx
 #~ msgid "Oops, something went wrong! {e}"
 #~ msgstr ""
@@ -2902,6 +3084,8 @@ msgid "Pending"
 msgstr "Oczekujące"
 
 #: components/app/interface/settings/ChannelSettings.tsx
+#: components/app/interface/settings/user/bots/ViewBot.tsx
+#: components/app/interface/settings/UserSettings.tsx
 msgid "Permissions"
 msgstr "Uprawnienia"
 
@@ -2911,6 +3095,14 @@ msgstr ""
 
 #: components/app/interface/settings/server/roles/ServerRoleOverview.tsx
 msgid "Permissions available without any role"
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "Permissions can only be granted when adding to a server."
+msgstr ""
+
+#: components/app/interface/settings/user/bots/ViewBot.tsx
+msgid "Permissions this bot is added to servers with"
 msgstr ""
 
 #: components/modal/modals/ScreenSharePicker.tsx
@@ -3105,6 +3297,7 @@ msgstr "Pozwala na odczytywanie wcześniej wysłanych wiadomości na kanałach"
 #: components/app/interface/settings/server/bans/ListBans.tsx
 #: components/modal/modals/BanMember.tsx
 #: components/modal/modals/BanNonMember.tsx
+#: src/interface/Admin.tsx
 msgid "Reason"
 msgstr "Powód"
 
@@ -3157,6 +3350,11 @@ msgstr ""
 #: components/auth/src/flows/FlowCreate.tsx
 #~ msgid "Register"
 #~ msgstr "Załóż konto"
+
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
+msgid "Registered"
+msgstr ""
 
 #: components/modal/modals/AddBot.tsx
 msgid "Registered since <0/>"
@@ -3337,6 +3535,14 @@ msgstr "Materiały pornograficzne publikowane bez zgody lub pornografia dziecię
 msgid "Review policy changes"
 msgstr "Przejrzyj zmiany polityki"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Revoke code"
+msgstr ""
+
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Revoked"
+msgstr ""
+
 #~ msgid "Roadmap"
 #~ msgstr ""
 
@@ -3368,6 +3574,14 @@ msgstr ""
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Rounded"
+msgstr ""
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Safe mode is on, custom CSS is disabled"
+msgstr ""
+
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Safe mode is on, so your custom CSS is not applied. You can still edit it below."
 msgstr ""
 
 #: components/app/interface/settings/channel/Overview.tsx
@@ -3444,6 +3658,10 @@ msgstr "Wyszukaj grupy..."
 #: components/modal/modals/CreateGroup.tsx
 msgid "Search for users..."
 msgstr "Wyszukaj użytkowników..."
+
+#: src/interface/Admin.tsx
+msgid "Search users"
+msgstr ""
 
 #~ msgid "See what we're currently working on."
 #~ msgstr ""
@@ -3647,6 +3865,10 @@ msgstr ""
 msgid "Show unread conversations in server list"
 msgstr ""
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Show users registered with this code"
+msgstr ""
+
 #: components/auth/src/flows/FlowLogin.tsx
 #~ msgid "Sign into Chatix"
 #~ msgstr "Zaloguj się do Chatix"
@@ -3669,6 +3891,10 @@ msgstr ""
 
 #: components/app/interface/settings/channel/Overview.tsx
 msgid "Slowmode off"
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "Some requested permissions can't be granted because you don't have them."
 msgstr ""
 
 #: components/modal/modals/EditEmail.tsx
@@ -3743,44 +3969,11 @@ msgstr "Rozpocznij rozmowę"
 msgid "Start with Computer"
 msgstr "Uruchamiaj przy starcie systemu"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
 #: components/ui/components/features/profiles/ProfileStatus.tsx
+#: src/interface/Admin.tsx
 msgid "Status"
 msgstr "Status"
-
-#~ msgid "Chatix Desktop"
-#~ msgstr ""
-
-#: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Chatix Developer"
-msgstr "Deweloper Chatix"
-
-#: components/app/interface/settings/user/Native.tsx
-msgid "Chatix for Desktop"
-msgstr "Chatix na komputer"
-
-#: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Chatix Founder"
-msgstr "Założyciel Chatix"
-
-#: components/auth/src/flows/FlowHome.tsx
-#~ msgid "Chatix is one of the best ways to stay connected with your friends and community, anywhere, anytime."
-#~ msgstr "Chatix to jeden z najlepszych sposobów, aby pozostać w kontakcie ze znajomymi i swoją społecznością — gdziekolwiek jesteś i kiedykolwiek chcesz."
-
-#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
-msgid "Chatix rocks!"
-msgstr ""
-
-#: components/app/interface/settings/user/Native.tsx
-msgid "Chatix will start in the system tray."
-msgstr ""
-
-#: src/AndroidNag.tsx
-msgid "Chatix works best as an app"
-msgstr ""
-
-#: components/auth/src/AppUpsell.tsx
-msgid "Chatix, right on <0>your desktop.</0>"
-msgstr ""
 
 #: components/ui/components/features/voice/callCard/VoiceCallCardActions.tsx
 msgid "Stop camera"
@@ -3847,6 +4040,8 @@ msgid "Sync your currently chosen language."
 msgstr "Synchronizuj obecnie wybrany język."
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "System"
 msgstr "System"
 
@@ -3901,6 +4096,18 @@ msgstr ""
 
 #: components/i18n/errors.tsx
 msgid "The bot is already on discover, the user must contact support to have it removed"
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "The bot will ask for permissions."
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "The bot will be granted the selected permissions."
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "The bot will not be granted any permissions."
 msgstr ""
 
 #: components/i18n/errors.tsx
@@ -3960,6 +4167,14 @@ msgstr "To konto nie jest aktywowane! Sprawdź skrzynkę odbiorczą swojego kont
 #: components/i18n/errors.tsx
 msgid "This bot is private and can only be added by the creator."
 msgstr "Ten bot jest prywatny i może zostać dodany tylko przez jego twórcę."
+
+#: components/modal/modals/AddBot.tsx
+msgid "This bot is requesting powerful permissions. Only grant them if you trust it."
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "This bot is requesting the following permissions"
+msgstr ""
 
 #: components/app/interface/settings/channel/Overview.tsx
 msgid "This channel is about..."
@@ -4024,6 +4239,11 @@ msgstr ""
 
 #: src/interface/ServerHome.tsx
 msgid "This role can't see any channels."
+msgstr ""
+
+#. placeholder {0}: managedBy()?.displayName ?? t`a bot`
+#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
+msgid "This role is managed by {0} and can't be deleted. It goes away when the bot is kicked or deleted."
 msgstr ""
 
 #: components/app/interface/settings/server/Overview.tsx
@@ -4123,6 +4343,14 @@ msgstr ""
 msgid "Try again"
 msgstr ""
 
+#: components/ui/themes/CustomCss.tsx
+msgid "Turn back on"
+msgstr ""
+
+#: src/interface/Admin.tsx
+msgid "Unban user"
+msgstr ""
+
 #: components/app/menus/UserContextMenu.tsx
 msgid "Unblock user"
 msgstr "Odblokuj użytkownika"
@@ -4206,6 +4434,10 @@ msgstr "Niechciana reklama lub spam"
 msgid "Until I turn it back on"
 msgstr "Dopóki nie włączę z powrotem"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#~ msgid "Unused"
+#~ msgstr ""
+
 #: components/app/interface/settings/user/_AccountCard.tsx
 msgid "Update available"
 msgstr ""
@@ -4242,7 +4474,12 @@ msgstr ""
 msgid "Use the graphics card to improve performance."
 msgstr "Użyj karty graficznej w celu zwiększenia wydajności."
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#~ msgid "Used"
+#~ msgstr ""
+
 #: components/app/interface/settings/server/bans/ListBans.tsx
+#: src/interface/Admin.tsx
 msgid "User"
 msgstr "Użytkownik"
 
@@ -4254,6 +4491,10 @@ msgstr "Zbanowano użytkownika"
 #: components/modal/modals/BanNonMember.tsx
 msgid "User broke a certain rule…"
 msgstr "Użytkownik złamał określoną zasadę…"
+
+#: src/interface/UserPage.tsx
+msgid "User Id"
+msgstr ""
 
 #: components/app/interface/settings/server/Overview.tsx
 msgid "User Joined"
@@ -4278,6 +4519,10 @@ msgstr "Użytkownik wyszedł z rozmowy"
 #: components/app/interface/settings/ServerSettings.tsx
 msgid "User Management"
 msgstr "Zarządzanie użytkownikami"
+
+#: src/interface/UserPage.tsx
+msgid "User not found"
+msgstr ""
 
 #: components/i18n/errors.tsx
 msgid "User session not found. Try switching users or logging in again."
@@ -4309,6 +4554,10 @@ msgstr "Nazwa użytkownika"
 #~ msgid "username#1234"
 #~ msgstr "nazwa_użytkownika#1234"
 
+#: src/interface/Admin.tsx
+msgid "Users"
+msgstr ""
+
 #: components/modal/modals/ChannelToggleMature.tsx
 msgid "Users will be asked to confirm their age before joining this channel."
 msgstr "Użytkownicy zostaną poproszeni o potwierdzenie wieku przed dołączeniem do tego kanału."
@@ -4322,6 +4571,7 @@ msgid "Users will no longer be asked to confirm their age before joining this ch
 msgstr "Użytkownicy nie będą poproszeni o potwierdzenie wieku przed dołączeniem do tego kanału.<0/> Proszę się upewnić, czy zawartość jest odpowiednia dla wszystkich grup wiekowych."
 
 #: components/app/interface/settings/server/invites/ListServerInvites.tsx
+#: components/app/interface/settings/user/AccountInvites.tsx
 msgid "Uses"
 msgstr ""
 
@@ -4350,6 +4600,10 @@ msgstr "Wideo"
 
 #: components/modal/modals/ViewAsRole.tsx
 msgid "View"
+msgstr ""
+
+#: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
+msgid "View Audit Logs"
 msgstr ""
 
 #: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
@@ -4386,6 +4640,10 @@ msgstr ""
 
 #: components/ui/components/design/LoadingScreen.tsx
 msgid "View status page"
+msgstr ""
+
+#: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
+msgid "View the server's audit log"
 msgstr ""
 
 #. placeholder {0}: names()
@@ -4669,6 +4927,10 @@ msgstr ""
 #: components/ui/components/features/voice/VoiceStatefulUserIcons.tsx
 msgid "You muted this user."
 msgstr "Wyciszyłeś tego użytkownika."
+
+#: components/modal/modals/AddBot.tsx
+msgid "You need Manage Roles on this server to grant permissions. The bot will be added without any."
+msgstr ""
 
 #: components/auth/src/flows/FlowHome.tsx
 #~ msgid "You were logged out!"

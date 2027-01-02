@@ -12,6 +12,7 @@ overrides:
 
 patchedDependencies:
   livekit-client: 89c117764eb3347ddbeb7a7290b55b5ff09becd8ec55b100d6f9024fd578f5d2
+  stoat-api: 4ab53f185f144c967a2a6227f883563294dc99b97d51742a12d31b21e957b851
 
 importers:
 
@@ -379,7 +380,7 @@ importers:
         version: 2.0.2
       stoat-api:
         specifier: 0.16.0
-        version: 0.16.0
+        version: 0.16.0(patch_hash=4ab53f185f144c967a2a6227f883563294dc99b97d51742a12d31b21e957b851)
       style-to-object:
         specifier: ^1.0.8
         version: 1.0.8
@@ -13957,7 +13958,7 @@ snapshots:
 
   stdin-discarder@0.3.2: {}
 
-  stoat-api@0.16.0:
+  stoat-api@0.16.0(patch_hash=4ab53f185f144c967a2a6227f883563294dc99b97d51742a12d31b21e957b851):
     dependencies:
       json-with-bigint: 3.4.4
 

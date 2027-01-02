@@ -142,6 +142,12 @@ msgstr "{0} üye çevrimiçi"
 msgid "{0} moved to position {1} of {2}"
 msgstr "{0}, {2} içindeki {1} numaralı konuma taşındı"
 
+#. placeholder {0}: invite.uses
+#. placeholder {1}: invite.max_uses ?? "∞"
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "{0} of {1} uses"
+msgstr ""
+
 #. placeholder {0}: name(id)
 #: src/interface/navigation/servers/railDrag.ts
 msgid "{0} picked up, use the arrow keys to move it and space to drop it"
@@ -300,6 +306,10 @@ msgstr "<0/> grup adını <1>{0}</1> olarak güncelledi"
 msgid "<0>Be careful!</0><1/>This is not the same as the link that was displayed:"
 msgstr "<0>Dikkat et!</0><1/>Bu gördüğün linkle aynı link değil:"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "0 for unlimited"
+msgstr ""
+
 #~ msgid "1 day"
 #~ msgstr "1 gün"
 
@@ -358,6 +368,10 @@ msgstr "24 saat"
 #~ msgid "7 days"
 #~ msgstr "7 gün"
 
+#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
+msgid "a bot"
+msgstr ""
+
 #: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
 msgid "Able to access channels on this server"
 msgstr "Bu sunucudaki kanallara erişebilme"
@@ -389,10 +403,22 @@ msgstr ""
 msgid "Acknowledge"
 msgstr "Kabul et"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
+msgid "Active"
+msgstr ""
+
 #: components/modal/modals/AddBot.tsx
 #: components/modal/modals/AddMembersToGroup.tsx
 msgid "Add"
 msgstr "Ekle"
+
+#. placeholder {0}: props.bot.username
+#. placeholder {1}: props.server.name
+#: components/modal/modals/AddBot.tsx
+msgid "Add {0} to {1}"
+msgstr ""
 
 #: components/modal/modals/AddFriend.tsx
 #: src/interface/Friends.tsx
@@ -444,12 +470,18 @@ msgid "Admin Panel"
 msgstr "Yönetici Paneli"
 
 #: components/app/interface/settings/UserSettings.tsx
+msgid "Administration"
+msgstr ""
+
+#: components/app/interface/settings/UserSettings.tsx
 msgid "Advanced"
 msgstr "Gelişmiş"
 
 #~ msgid "Affects all roles and users"
 #~ msgstr "Tüm rol ve kullanıcıları etkiler"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#: src/interface/Admin.tsx
 #: src/interface/Friends.tsx
 msgid "All"
 msgstr "Tümü"
@@ -543,6 +575,10 @@ msgstr ""
 msgid "Appearance"
 msgstr "Görünüm"
 
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Apply custom CSS"
+msgstr ""
+
 #: components/modal/modals/SignOutSessions.tsx
 msgid "Are you sure you want to clear your sessions?"
 msgstr "Oturumlarınızı silmek istediğinizden emin misiniz?"
@@ -582,6 +618,10 @@ msgstr "Daha düşük yetkideki rolleri, düşük yetkileri olan üyelere verebi
 msgid "Assign Roles"
 msgstr "Rolleri Atayabilme"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "At least {MIN_CODE_LENGTH} characters"
+msgstr ""
+
 #: components/modal/modals/ScreenShareSettings.tsx
 msgid "Audio disabled by browser"
 msgstr "Tarayıcı tarafından ses devre dışı bırakıldı"
@@ -602,10 +642,15 @@ msgstr "Profil Resmi"
 #: components/app/interface/settings/user/_AccountCard.tsx
 #: components/auth/src/flows/FlowCheck.tsx
 #: components/auth/src/flows/FlowCreate.tsx
+#: components/modal/modals/AddBot.tsx
 #: components/modal/modals/MFAFlow.tsx
 #: src/interface/channels/AgeGate.tsx
 msgid "Back"
 msgstr "Geri"
+
+#: src/interface/UserPage.tsx
+msgid "Back to administration"
+msgstr ""
 
 #: components/ui/components/features/profiles/ProfileBadges.tsx
 msgid "Badges"
@@ -613,8 +658,14 @@ msgstr "Rozetler"
 
 #: components/modal/modals/BanMember.tsx
 #: components/modal/modals/BanNonMember.tsx
+#: src/interface/Admin.tsx
 msgid "Ban"
 msgstr "Yasakla"
+
+#. placeholder {0}: banTarget()?.username
+#: src/interface/Admin.tsx
+msgid "Ban {0} from this instance."
+msgstr ""
 
 #: components/modal/modals/ReportContent.tsx
 msgid "Ban evasion"
@@ -636,13 +687,27 @@ msgstr "Üyeyi Yasakla"
 msgid "Ban Members"
 msgstr "Üyeleri Yasakla"
 
+#: src/interface/UserPage.tsx
+msgid "Ban Reason"
+msgstr ""
+
 #: components/app/menus/UserContextMenu.tsx
+#: src/interface/Admin.tsx
 msgid "Ban user"
 msgstr "Kullanıcıyı yasakla"
 
 #: components/modal/modals/BanNonMember.tsx
 msgid "Ban User"
 msgstr "Kullanıcıyı Yasakla"
+
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
+msgid "Banned"
+msgstr ""
+
+#: src/interface/Admin.tsx
+msgid "Banned from this instance"
+msgstr ""
 
 #: components/app/interface/settings/server/Overview.tsx
 #: components/app/interface/settings/user/profile/UserProfileEditor.tsx
@@ -666,8 +731,18 @@ msgid "Blocked User"
 msgstr "Engellenen Kullanıcı"
 
 #: components/app/interface/channels/text/Message.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "Bot"
 msgstr "Bot‎"
+
+#: src/interface/Admin.tsx
+msgid "Bots"
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "Bots are not endorsed by Chatix."
+msgstr ""
 
 #: components/app/interface/settings/user/voice/VoiceProcessingOptions.tsx
 msgid "Browser"
@@ -752,6 +827,7 @@ msgstr "Keşfet isteğinin durumunu alamıyoruz"
 #: components/modal/modals/TimeoutMember.tsx
 #: components/modal/modals/TransferGroup.tsx
 #: components/modal/modals/ViewAsRole.tsx
+#: src/interface/Admin.tsx
 msgid "Cancel"
 msgstr "İptal et"
 
@@ -885,6 +961,37 @@ msgstr ""
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Chat Input"
 msgstr "Sohbet Girdisi"
+
+#: components/ui/components/features/profiles/ProfileBadges.tsx
+msgid "Chatix Developer"
+msgstr "Chatix Geliştiricisi"
+
+#: components/app/interface/settings/user/Native.tsx
+msgid "Chatix for Desktop"
+msgstr "Masaüstü için Chatix"
+
+#: components/ui/components/features/profiles/ProfileBadges.tsx
+msgid "Chatix Founder"
+msgstr "Chatix Kurucusu"
+
+#~ msgid "Chatix is one of the best ways to stay connected with your friends and community, anywhere, anytime."
+#~ msgstr "Chatix arkadaşlarınıza istediğiniz zaman, istediğiniz yerde bağlanmanın en iyi yollarından biridir."
+
+#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
+msgid "Chatix rocks!"
+msgstr "Chatix harika!"
+
+#: components/app/interface/settings/user/Native.tsx
+msgid "Chatix will start in the system tray."
+msgstr "Chatix arka planda çalışmaya başlayacak."
+
+#: src/AndroidNag.tsx
+msgid "Chatix works best as an app"
+msgstr "Chatix, bir uygulama olarak en iyi şekilde çalışır"
+
+#: components/auth/src/AppUpsell.tsx
+msgid "Chatix, right on <0>your desktop.</0>"
+msgstr "Chatix, tam da <0>masaüstünüzde.</0>"
 
 #. placeholder {0}: props.discoverable instanceof Bot ? "bot" : "server"
 #: components/app/interface/settings/shared/Discoverable.tsx
@@ -1096,6 +1203,10 @@ msgstr "Dosyayı kopyala"
 msgid "Copy ID"
 msgstr "ID'yi Kopyala"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Copy invite code"
+msgstr ""
+
 #: components/app/interface/settings/server/invites/ListServerInvites.tsx
 msgid "Copy invite link"
 msgstr "Davet bağlantısını kopyala"
@@ -1128,6 +1239,10 @@ msgstr "Mesaj ID'sini kopyala"
 #: components/app/menus/MessageContextMenu.tsx
 msgid "Copy message link"
 msgstr "Mesaj linkini kopyala"
+
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Copy registration link"
+msgstr ""
 
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
 msgid "Copy role ID"
@@ -1332,9 +1447,25 @@ msgstr "Mevcut Oturum"
 msgid "Custom"
 msgstr "Özel"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Custom code"
+msgstr ""
+
 #: components/ui/components/design/ColourPicker.tsx
 msgid "Custom colour"
 msgstr "Özel renk"
+
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Custom CSS"
+msgstr ""
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Custom CSS was turned off because it was hiding the app"
+msgstr ""
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Custom CSS was turned off because the app was restarted several times in a row"
+msgstr ""
 
 #: components/modal/modals/CustomStatus.tsx
 msgid "Custom status"
@@ -1347,6 +1478,10 @@ msgstr "Kişiye özel çerçeve"
 #: components/app/interface/settings/ServerSettings.tsx
 msgid "Customisation"
 msgstr "Özelleştirme"
+
+#: components/modal/modals/AddBot.tsx
+msgid "Dangerous permission"
+msgstr ""
 
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
@@ -1583,6 +1718,10 @@ msgstr "Kanal listesindeki bir ses kanalına çift tıklayarak hemen o kanala ka
 msgid "Download for desktop"
 msgstr "Masaüstü için indir"
 
+#: src/interface/Admin.tsx
+msgid "Drag to resize"
+msgstr ""
+
 #: components/modal/modals/ReportContent.tsx
 msgid "Drugs or illegal goods"
 msgstr "Uyuşturucu veya yasadışı ürün"
@@ -1661,6 +1800,8 @@ msgstr "Şu tarihten itibaren geçerli <0/> (<1/>)"
 #: components/app/interface/settings/user/Account.tsx
 #: components/auth/src/flows/Form.tsx
 #: components/modal/modals/EditEmail.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "Email"
 msgstr "E-posta"
 
@@ -1766,6 +1907,14 @@ msgstr "Kullanmayı istediğiniz kullanıcı adınızı girin."
 #: components/app/interface/settings/ServerSettings.tsx
 msgid "Everyone"
 msgstr "Herkes"
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Exit"
+msgstr ""
+
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Exit safe mode"
+msgstr ""
 
 #: components/modal/modals/CreateInvite.tsx
 msgid "Expire After"
@@ -1903,6 +2052,10 @@ msgstr "Meyve Salatası"
 msgid "Generate a new token if it gets lost or compromised"
 msgstr "Kaybolması veya başkasının eline geçmesi durumunda yeni bir token oluştur"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Generate code"
+msgstr ""
+
 #: components/app/interface/settings/user/Account.tsx
 msgid "Generate Recovery Codes"
 msgstr "Kurtarma Kodu Oluştur"
@@ -1920,13 +2073,13 @@ msgid "Get active recovery codes"
 msgstr "Aktif kurtarma kodlarını al"
 
 #: components/auth/src/AppUpsell.tsx
+msgid "Get Chatix for Android and keep up with your friends wherever you are."
+msgstr "Android için Chatix’ı indirin ve nerede olursanız olun arkadaşlarınızla iletişimde kalın."
+
+#: components/auth/src/AppUpsell.tsx
 #: src/AndroidNag.tsx
 msgid "Get it on Google Play"
 msgstr "Google Play'den indirin"
-
-#: components/auth/src/AppUpsell.tsx
-msgid "Get Chatix for Android and keep up with your friends wherever you are."
-msgstr "Android için Chatix’ı indirin ve nerede olursanız olun arkadaşlarınızla iletişimde kalın."
 
 #: components/auth/src/AppUpsell.tsx
 msgid "Get the desktop app for Windows, macOS and Linux and keep your conversations one click away."
@@ -2128,9 +2281,17 @@ msgid "Invite Bot"
 msgstr "Botu Davet Et"
 
 #: components/app/interface/settings/server/invites/ListServerInvites.tsx
+#: components/app/interface/settings/user/AccountInvites.tsx
 #: components/auth/src/flows/Form.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "Invite Code"
 msgstr "Davet Kodu"
+
+#: components/app/interface/settings/UserSettings.tsx
+#: src/interface/Admin.tsx
+msgid "Invite Codes"
+msgstr ""
 
 #: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
 msgid "Invite Others"
@@ -2159,6 +2320,10 @@ msgstr "alakasız mizah rozeti 2"
 #: components/app/interface/settings/user/Language.tsx
 msgid "ISO Standard (YYYY-MM-DD)"
 msgstr "ISO Standartı (YYYY-AA-GG)"
+
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Issue invite code"
+msgstr ""
 
 #: components/modal/modals/Invite.tsx
 #: components/modal/modals/JoinServer.tsx
@@ -2240,6 +2405,11 @@ msgstr "Dil"
 #: components/app/interface/settings/user/Sync.tsx
 msgid "Last sync <0/>"
 msgstr "En son senkronize edilen tarih <0/>"
+
+#. placeholder {0}: invite.claimed_username
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Last used by {0}"
+msgstr ""
 
 #: src/interface/channels/text/TextSearchSidebar.tsx
 msgid "Latest"
@@ -2650,6 +2820,10 @@ msgstr "Sunucuda Yeni"
 msgid "New unreads"
 msgstr "Okunmamış mesajlar"
 
+#: components/modal/modals/AddBot.tsx
+msgid "Next"
+msgstr ""
+
 #: components/app/interface/settings/user/keybinds/labels.tsx
 msgid "Next channel"
 msgstr ""
@@ -2790,6 +2964,10 @@ msgstr "Sadece bahsetmelerden haberdar edileceksin"
 msgid "Only send audio while you hold a key down"
 msgstr ""
 
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Only use CSS you trust. Custom CSS can load content from other websites, which can reveal your IP address and details about what is on screen, and it can hide or change parts of the app. If something breaks, reload or restart the app three times within a minute to turn it off."
+msgstr ""
+
 #~ msgid "Oops, something went wrong! {e}"
 #~ msgstr "Uh oh! Bir şeyler yanlış gitti! {e}"
 
@@ -2866,6 +3044,8 @@ msgid "Pending"
 msgstr "Beklemede"
 
 #: components/app/interface/settings/ChannelSettings.tsx
+#: components/app/interface/settings/user/bots/ViewBot.tsx
+#: components/app/interface/settings/UserSettings.tsx
 msgid "Permissions"
 msgstr "İzinler"
 
@@ -2876,6 +3056,14 @@ msgstr "Herhangi bir rol istisnası uygulanmadığında geçerli olan izinler"
 #: components/app/interface/settings/server/roles/ServerRoleOverview.tsx
 msgid "Permissions available without any role"
 msgstr "Herhangi bir rol olmadan geçerli olan izinler"
+
+#: components/modal/modals/AddBot.tsx
+msgid "Permissions can only be granted when adding to a server."
+msgstr ""
+
+#: components/app/interface/settings/user/bots/ViewBot.tsx
+msgid "Permissions this bot is added to servers with"
+msgstr ""
 
 #: components/modal/modals/ScreenSharePicker.tsx
 msgid "Pick a Screen to Share"
@@ -3064,6 +3252,7 @@ msgstr "Kanallarda gönderilen eski mesajları oku"
 #: components/app/interface/settings/server/bans/ListBans.tsx
 #: components/modal/modals/BanMember.tsx
 #: components/modal/modals/BanNonMember.tsx
+#: src/interface/Admin.tsx
 msgid "Reason"
 msgstr "Sebep"
 
@@ -3115,6 +3304,11 @@ msgstr ""
 
 #~ msgid "Register"
 #~ msgstr "Kaydol"
+
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
+msgid "Registered"
+msgstr ""
 
 #: components/modal/modals/AddBot.tsx
 msgid "Registered since <0/>"
@@ -3295,6 +3489,14 @@ msgstr "İntikam içerikli veya reşit olmayan bireyleri içeren pornografi"
 msgid "Review policy changes"
 msgstr "Politika değişikliklerini gözden geçir"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Revoke code"
+msgstr ""
+
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Revoked"
+msgstr ""
+
 #: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
 msgid "Role Colour"
 msgstr "Rol rengi"
@@ -3324,6 +3526,14 @@ msgstr "Geçersiz Kılma İçermeyen Roller"
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
 msgid "Rounded"
 msgstr "Yuvarlak"
+
+#: components/ui/themes/CustomCss.tsx
+msgid "Safe mode is on, custom CSS is disabled"
+msgstr ""
+
+#: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+msgid "Safe mode is on, so your custom CSS is not applied. You can still edit it below."
+msgstr ""
 
 #: components/app/interface/settings/channel/Overview.tsx
 #: components/app/interface/settings/channel/webhooks/ViewWebhook.tsx
@@ -3399,6 +3609,10 @@ msgstr "Grupları ara..."
 #: components/modal/modals/CreateGroup.tsx
 msgid "Search for users..."
 msgstr "Kullanıcıları ara..."
+
+#: src/interface/Admin.tsx
+msgid "Search users"
+msgstr ""
 
 #: components/app/interface/settings/user/voice/VoiceInputOptions.tsx
 msgid "Select audio input"
@@ -3599,6 +3813,10 @@ msgstr "Diğerlerini göster"
 msgid "Show unread conversations in server list"
 msgstr ""
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+msgid "Show users registered with this code"
+msgstr ""
+
 #~ msgid "Sign into Chatix"
 #~ msgstr "Chatix'a giriş yap"
 
@@ -3620,6 +3838,10 @@ msgstr "Yavaş mod aktif."
 #: components/app/interface/settings/channel/Overview.tsx
 msgid "Slowmode off"
 msgstr "Yavaş mod kapalı"
+
+#: components/modal/modals/AddBot.tsx
+msgid "Some requested permissions can't be granted because you don't have them."
+msgstr ""
 
 #: components/modal/modals/EditEmail.tsx
 msgid "someone@example.com"
@@ -3690,40 +3912,11 @@ msgstr "Aramayı başlat"
 msgid "Start with Computer"
 msgstr "Bilgisayar ile birlikte başlat"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
 #: components/ui/components/features/profiles/ProfileStatus.tsx
+#: src/interface/Admin.tsx
 msgid "Status"
 msgstr "Durum"
-
-#: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Chatix Developer"
-msgstr "Chatix Geliştiricisi"
-
-#: components/app/interface/settings/user/Native.tsx
-msgid "Chatix for Desktop"
-msgstr "Masaüstü için Chatix"
-
-#: components/ui/components/features/profiles/ProfileBadges.tsx
-msgid "Chatix Founder"
-msgstr "Chatix Kurucusu"
-
-#~ msgid "Chatix is one of the best ways to stay connected with your friends and community, anywhere, anytime."
-#~ msgstr "Chatix arkadaşlarınıza istediğiniz zaman, istediğiniz yerde bağlanmanın en iyi yollarından biridir."
-
-#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
-msgid "Chatix rocks!"
-msgstr "Chatix harika!"
-
-#: components/app/interface/settings/user/Native.tsx
-msgid "Chatix will start in the system tray."
-msgstr "Chatix arka planda çalışmaya başlayacak."
-
-#: src/AndroidNag.tsx
-msgid "Chatix works best as an app"
-msgstr "Chatix, bir uygulama olarak en iyi şekilde çalışır"
-
-#: components/auth/src/AppUpsell.tsx
-msgid "Chatix, right on <0>your desktop.</0>"
-msgstr "Chatix, tam da <0>masaüstünüzde.</0>"
 
 #: components/ui/components/features/voice/callCard/VoiceCallCardActions.tsx
 msgid "Stop camera"
@@ -3790,6 +3983,8 @@ msgid "Sync your currently chosen language."
 msgstr "Şu anda seçili olan dili senkronize et."
 
 #: components/app/interface/settings/user/appearance/AppearanceMenu.tsx
+#: src/interface/Admin.tsx
+#: src/interface/UserPage.tsx
 msgid "System"
 msgstr "Sistem"
 
@@ -3844,6 +4039,18 @@ msgstr "Bot, moderatörler tarafından Keşfetten kaldırılmıştır; kullanıc
 #: components/i18n/errors.tsx
 msgid "The bot is already on discover, the user must contact support to have it removed"
 msgstr "Bot halihazırda Keşfette, kullanıcının botun kaldırılması için destek ekibiyle iletişime geçmesi gerekiyor"
+
+#: components/modal/modals/AddBot.tsx
+msgid "The bot will ask for permissions."
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "The bot will be granted the selected permissions."
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "The bot will not be granted any permissions."
+msgstr ""
 
 #: components/i18n/errors.tsx
 msgid "The Discover request is approved or the item has been removed from discover. In either case, the user must contact support."
@@ -3902,6 +4109,14 @@ msgstr "Bu hesap aktive edilmemiş! Lütfen hesabının gelenler kutusunu kontro
 #: components/i18n/errors.tsx
 msgid "This bot is private and can only be added by the creator."
 msgstr "Bu bot kişiye özeldir ve sadece botu oluşturan kişi tarafından eklenebilir."
+
+#: components/modal/modals/AddBot.tsx
+msgid "This bot is requesting powerful permissions. Only grant them if you trust it."
+msgstr ""
+
+#: components/modal/modals/AddBot.tsx
+msgid "This bot is requesting the following permissions"
+msgstr ""
 
 #: components/app/interface/settings/channel/Overview.tsx
 msgid "This channel is about..."
@@ -3966,6 +4181,11 @@ msgstr ""
 
 #: src/interface/ServerHome.tsx
 msgid "This role can't see any channels."
+msgstr ""
+
+#. placeholder {0}: managedBy()?.displayName ?? t`a bot`
+#: components/app/interface/settings/server/roles/ServerRoleEditor.tsx
+msgid "This role is managed by {0} and can't be deleted. It goes away when the bot is kicked or deleted."
 msgstr ""
 
 #: components/app/interface/settings/server/Overview.tsx
@@ -4065,6 +4285,14 @@ msgstr "Sorun giderme"
 msgid "Try again"
 msgstr "Tekrar deneyin"
 
+#: components/ui/themes/CustomCss.tsx
+msgid "Turn back on"
+msgstr ""
+
+#: src/interface/Admin.tsx
+msgid "Unban user"
+msgstr ""
+
 #: components/app/menus/UserContextMenu.tsx
 msgid "Unblock user"
 msgstr "Kullanıcının engelini kaldır"
@@ -4148,6 +4376,10 @@ msgstr "İstenmeyen reklam veya spam"
 msgid "Until I turn it back on"
 msgstr "Ben tekrar açana kadar"
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#~ msgid "Unused"
+#~ msgstr ""
+
 #: components/app/interface/settings/user/_AccountCard.tsx
 msgid "Update available"
 msgstr ""
@@ -4184,7 +4416,12 @@ msgstr "Harici Emojileri Kullan"
 msgid "Use the graphics card to improve performance."
 msgstr "Ekran kartını kullanarak performansı arttır."
 
+#: components/app/interface/settings/user/AccountInvites.tsx
+#~ msgid "Used"
+#~ msgstr ""
+
 #: components/app/interface/settings/server/bans/ListBans.tsx
+#: src/interface/Admin.tsx
 msgid "User"
 msgstr "Kullanıcı"
 
@@ -4196,6 +4433,10 @@ msgstr "Kullanıcı Yasaklandı"
 #: components/modal/modals/BanNonMember.tsx
 msgid "User broke a certain rule…"
 msgstr "Kullanıcı bir kuralı çiğnedi…"
+
+#: src/interface/UserPage.tsx
+msgid "User Id"
+msgstr ""
 
 #: components/app/interface/settings/server/Overview.tsx
 msgid "User Joined"
@@ -4220,6 +4461,10 @@ msgstr "Kullanıcı Aramadan Ayrıldı"
 #: components/app/interface/settings/ServerSettings.tsx
 msgid "User Management"
 msgstr "Kullanıcı Yönetimi"
+
+#: src/interface/UserPage.tsx
+msgid "User not found"
+msgstr ""
 
 #: components/i18n/errors.tsx
 msgid "User session not found. Try switching users or logging in again."
@@ -4251,6 +4496,10 @@ msgstr "Kullanıcı Adı"
 #~ msgid "username#1234"
 #~ msgstr "kullanıcıadı#1234"
 
+#: src/interface/Admin.tsx
+msgid "Users"
+msgstr ""
+
 #: components/modal/modals/ChannelToggleMature.tsx
 msgid "Users will be asked to confirm their age before joining this channel."
 msgstr "Kullanıcılar bu kanala katılmadan önce yaşlarını doğrulamaları istenecek."
@@ -4264,6 +4513,7 @@ msgid "Users will no longer be asked to confirm their age before joining this ch
 msgstr "Kullanıcılar artık bu kanala katıldıklarında yaşlarını doğrulamaları istenmeyecek.<0/> Lütfen içeriğin tüm yaş gruplarına uygun olduğundan emin olun."
 
 #: components/app/interface/settings/server/invites/ListServerInvites.tsx
+#: components/app/interface/settings/user/AccountInvites.tsx
 msgid "Uses"
 msgstr ""
 
@@ -4286,6 +4536,10 @@ msgstr "Video"
 
 #: components/modal/modals/ViewAsRole.tsx
 msgid "View"
+msgstr ""
+
+#: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
+msgid "View Audit Logs"
 msgstr ""
 
 #: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
@@ -4323,6 +4577,10 @@ msgstr ""
 #: components/ui/components/design/LoadingScreen.tsx
 msgid "View status page"
 msgstr "Durum sayfasını görüntüle"
+
+#: components/app/interface/settings/channel/permissions/ChannelPermissionsEditor.tsx
+msgid "View the server's audit log"
+msgstr ""
 
 #. placeholder {0}: names()
 #: src/interface/navigation/channels/ViewAsBanner.tsx
@@ -4603,6 +4861,10 @@ msgstr "Bu öğeyi Keşfete gönderemezsiniz."
 #: components/ui/components/features/voice/VoiceStatefulUserIcons.tsx
 msgid "You muted this user."
 msgstr "Bu kullanıcıyı susturdunuz."
+
+#: components/modal/modals/AddBot.tsx
+msgid "You need Manage Roles on this server to grant permissions. The bot will be added without any."
+msgstr ""
 
 #~ msgid "You were logged out!"
 #~ msgstr "Çıkış yapmışsınız!"

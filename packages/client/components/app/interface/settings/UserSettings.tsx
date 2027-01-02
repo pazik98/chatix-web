@@ -1,6 +1,7 @@
 import { Show } from "solid-js";
 
 import { Trans, useLingui } from "@lingui/solid/macro";
+import { useNavigate } from "@solidjs/router";
 import { Server } from "@stoat/lib";
 import { css } from "styled-system/css";
 
@@ -18,6 +19,7 @@ import { SettingsConfiguration } from ".";
 import { AccountCard, BackCard, UpdateCard } from "./user/_AccountCard";
 import Accessibility from "./user/Accessibility";
 import { MyAccount } from "./user/Account";
+import { AccountInvites } from "./user/AccountInvites";
 import AdvancedSettings from "./user/Advanced";
 import { AppearanceMenu } from "./user/appearance";
 import { MyBots, ViewBot } from "./user/bots";
@@ -92,6 +94,8 @@ const Config: SettingsConfiguration<{ server: Server }> = {
         return <Sessions />;
       case "bots":
         return <MyBots />;
+      case "invites":
+        return <AccountInvites />;
       case "language":
         return <LanguageSettings />;
       case "feedback":
@@ -121,6 +125,7 @@ const Config: SettingsConfiguration<{ server: Server }> = {
     const { pop, openModal } = useModals();
     const { logout } = useClientLifecycle();
     const { limits, config } = useInstance();
+    const navigate = useNavigate();
 
     return {
       context: null!,
@@ -236,6 +241,20 @@ const Config: SettingsConfiguration<{ server: Server }> = {
               id: "bots",
               icon: <Symbol size={20}>smart_toy</Symbol>,
               title: <Trans>My Bots</Trans>,
+            },
+            {
+              id: "invites",
+              icon: <Symbol size={20}>confirmation_number</Symbol>,
+              title: <Trans>Invite Codes</Trans>,
+            },
+            {
+              id: "admin",
+              icon: <Symbol size={20}>admin_panel_settings</Symbol>,
+              title: <Trans>Administration</Trans>,
+              onClick: () => {
+                onClose?.();
+                navigate("/admin");
+              },
             },
             {
               id: "feedback",

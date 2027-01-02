@@ -5,6 +5,7 @@ import server from "./ServerSettings";
 import user from "./UserSettings";
 
 export { Settings } from "./Settings";
+export { AccountInvites } from "./user/AccountInvites";
 
 export type SettingsConfiguration<T> = {
   /**
