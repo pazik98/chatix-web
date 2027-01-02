@@ -156,6 +156,9 @@ const Header = styled("td", {
 const Head = styled("thead", {
   base: {
     color: "var(--md-sys-color-on-surface-variant)",
+    // Match the body/medium size used by Text in data cells so headers and
+    // data share the same type size.
+    fontSize: "0.875rem",
   },
 });
 
