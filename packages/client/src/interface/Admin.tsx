@@ -364,20 +364,9 @@ function AdminUsers(props: { filterCode?: Accessor<string | undefined> }) {
                             </Text>
                           }
                         >
-                          <span
-                            use:floating={{
-                              tooltip: {
-                                placement: "bottom",
-                                content:
-                                  user.ban_reason ??
-                                  t`Banned from this instance`,
-                              },
-                            }}
-                          >
-                            <Text>
-                              <Trans>Banned</Trans>
-                            </Text>
-                          </span>
+                          <Text>
+                            <Trans>Banned</Trans>
+                          </Text>
                         </Show>
                         <Show
                           when={user.banned}
