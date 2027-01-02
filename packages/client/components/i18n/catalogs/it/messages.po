@@ -1133,6 +1133,10 @@ msgstr "Chiudere la chat con {0}?"
 msgid "Code"
 msgstr "Codice"
 
+#: components/i18n/errors.tsx
+msgid "Code already is use"
+msgstr ""
+
 #: components/ui/components/features/voice/callCard/VoiceCallCardActiveRoom.tsx
 #, fuzzy
 msgid "Collapse call window"

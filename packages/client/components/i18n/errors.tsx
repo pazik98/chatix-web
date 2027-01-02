@@ -38,7 +38,8 @@ type KnownError =
   | API.Error
   | AuthError
   | { type: "SocketError" }
-  | { type: "ViewingAsRole" };
+  | { type: "ViewingAsRole" }
+  | { type: "InviteCodeTaken" };
 
 /**
  * Translate any error
@@ -133,6 +134,8 @@ export function useError() {
           return t`Your session ended, possibly because you logged out on another device. Log in again to continue.`;
         case "InvalidUsername":
           return t`This username is not allowed.`;
+        case "InviteCodeTaken":
+          return t`Code already is use`;
         case "MissingPermission":
         case "MissingUserPermission":
           return t`You do not have permission to do this.`;

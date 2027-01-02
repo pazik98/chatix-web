@@ -1055,6 +1055,10 @@ msgstr "{0} とのDMを閉じますか？"
 msgid "Code"
 msgstr "招待コード"
 
+#: components/i18n/errors.tsx
+msgid "Code already is use"
+msgstr ""
+
 #: components/ui/components/features/voice/callCard/VoiceCallCardActiveRoom.tsx
 msgid "Collapse call window"
 msgstr "通話ウィンドウを折りたたむ"

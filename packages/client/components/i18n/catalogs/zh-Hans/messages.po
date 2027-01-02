@@ -1047,6 +1047,10 @@ msgstr "关闭与 {0} 的对话？"
 msgid "Code"
 msgstr "代码"
 
+#: components/i18n/errors.tsx
+msgid "Code already is use"
+msgstr ""
+
 #: components/ui/components/features/voice/callCard/VoiceCallCardActiveRoom.tsx
 msgid "Collapse call window"
 msgstr "收起通话窗口"

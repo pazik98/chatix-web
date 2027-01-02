@@ -1104,6 +1104,10 @@ msgstr "Fermer la conversation avec {0} ?"
 msgid "Code"
 msgstr "Code"
 
+#: components/i18n/errors.tsx
+msgid "Code already is use"
+msgstr ""
+
 #: components/ui/components/features/voice/callCard/VoiceCallCardActiveRoom.tsx
 msgid "Collapse call window"
 msgstr "Réduire la fenêtre d'appel"
