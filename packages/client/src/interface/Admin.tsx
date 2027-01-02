@@ -358,7 +358,11 @@ function AdminUsers(props: { filterCode?: Accessor<string | undefined> }) {
                       <Row align gap="xs">
                         <Show
                           when={user.banned}
-                          fallback={<Trans>Active</Trans>}
+                          fallback={
+                            <Text>
+                              <Trans>Active</Trans>
+                            </Text>
+                          }
                         >
                           <span
                             use:floating={{
